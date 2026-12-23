@@ -1,0 +1,6 @@
+{
+  "name": "CarePro",
+  "description": "A local browser-based Hospital Management System for managing doctors, patients, and clinic appointments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
