@@ -1,12 +1,12 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+<img width="1200" height="475" alt="GHBanner" src="https://app.netlify.com/projects/guileless-maamoul-fccbc9/agent-runs/new" />
 </div>
 
 # Run and deploy your AI Studio app
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/c5a9127f-e2de-4ef6-aad8-43c18729772f
+View your app in AI Studio:(https://app.netlify.com/projects/guileless-maamoul-fccbc9/agent-runs/new)
 
 ## Run Locally
 
