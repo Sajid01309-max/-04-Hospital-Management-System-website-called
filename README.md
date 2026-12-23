@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://app.netlify.com/projects/guileless-maamoul-fccbc9/agent-runs/new" />
+<img width="1200" height="475"  src="https://app.netlify.com/projects/guileless-maamoul-fccbc9/agent-runs/new" />
 </div>
 
 # Run and deploy your AI Studio app
